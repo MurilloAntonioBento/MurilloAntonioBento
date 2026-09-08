@@ -1,22 +1,17 @@
 
 <h1 align="center">Olá, eu sou Murillo Antonio Bento ✋</h1>
 
+<p align="center">Desenvolvedor focado em construir projetos reais e aprender na prática, <strong>apaixonado por tecnologia e programação</strong>. Eu valorizo código limpo, consistente, bem estruturado e organizado, resolvendo problemas do mundo real.</p>&nbsp;
 
-<p align="center">Desenvolvedor focado em construir projetos reais e aprender na prática. Experiência em Frontend com JavaScript e React. Atualmente focado em evoluir como desenvolvedor back-end. Valorizo ​​código limpo, consistência e resolução de problemas do mundo real.</p>&nbsp;
  
  &nbsp;
  &nbsp;
 
 ## Linguagens e Tecnologias:
 
-<div style="display: inline_block"><br>
-  <img align="center" alt="Murillo-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="Murillo-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="Murillo-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="Murillo-JAVA" height="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg"/>
-</div>
-
-&nbsp;
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,java,git,github,vscode" />
+</p>
 &nbsp;
 
 <br/>
@@ -32,3 +27,9 @@
   
   
 <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=8F0D87&height=120&section=footer"/>
+
+<p align="center">
+  <sub>
+    © 2026 Murillo • Desenvolvendo • Aprendendo  • Evoluindo
+  </sub>
+</p>
